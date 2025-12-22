@@ -1,0 +1,70 @@
+# ================================
+# Core Python & Utilities
+# ================================
+numpy>=1.24
+pandas>=2.0
+scipy>=1.11
+pyyaml>=6.0
+python-dotenv>=1.0
+tqdm>=4.66
+joblib>=1.3
+loguru>=0.7
+
+# ================================
+# Visualization
+# ================================
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.18
+
+# ================================
+# Time Series Models (Classical)
+# ================================
+statsmodels>=0.14        # ARIMA / SARIMA
+pmdarima>=2.0            # auto-ARIMA
+prophet>=1.1             # Facebook Prophet
+
+# ================================
+# Machine Learning
+# ================================
+scikit-learn>=1.4
+
+# ================================
+# Deep Learning (LSTM / GRU)
+# ================================
+tensorflow>=2.16         # LSTM / GRU
+keras>=2.16
+
+# ================================
+# Model Tracking & Experiments
+# ================================
+mlflow>=2.11
+
+# ================================
+# API Deployment
+# ================================
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+
+# ================================
+# Streamlit Dashboard
+# ================================
+streamlit>=1.32
+
+# ================================
+# Cloud & Storage (AWS Ready)
+# ================================
+boto3>=1.34
+s3fs>=2024.3.0
+pyarrow>=14.0
+
+# ================================
+# Docker / Production Utilities
+# ================================
+gunicorn>=21.2
+
+# ================================
+# Evaluation & Monitoring
+# ================================
+scikit-optimize>=0.10
